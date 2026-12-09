@@ -94,7 +94,12 @@ h3 {
   bottom: 0;
   left: 0;
   height: 5px;
-  background: linear-gradient(90deg, #00aee8 0 33%, #f5ce31 33% 66%, #e9438c 66%);
+  background: linear-gradient(
+    90deg,
+    #00aee8 0 33%,
+    #f5ce31 33% 66%,
+    #e9438c 66%
+  );
 }
 
 .brand-name {
@@ -240,7 +245,10 @@ h3 {
   color: #686e72;
   font-size: 10px;
   text-decoration: none;
-  transition: color 160ms ease, border-color 160ms ease, background 160ms ease;
+  transition:
+    color 160ms ease,
+    border-color 160ms ease,
+    background 160ms ease;
 }
 
 .category-nav a:hover,
@@ -303,7 +311,10 @@ h3 {
   border-radius: 22px;
   font-size: 12px;
   text-decoration: none;
-  transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+  transition:
+    background 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
 }
 
 .button:hover {
@@ -424,7 +435,7 @@ h3 {
 }
 
 .site-footer p,
-.site-footer>a:last-child {
+.site-footer > a:last-child {
   margin: 0;
   color: #727a80;
   font-size: 11px;

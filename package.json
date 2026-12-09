@@ -3,14 +3,17 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  
   "scripts": {
-    "start": "vite src",
-    "dev": "vite src",
-    "build": "vite build src",
-    "lint": "eslint src/js"
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint src/js",
+    "format": "prettier --write \"src/**/*.{html,css,js,json}\""
   },
   "devDependencies": {
     "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
     "vite": "^8.4.2"
   }
 }

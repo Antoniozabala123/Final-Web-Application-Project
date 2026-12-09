@@ -1,26 +1,32 @@
 function escapeHtml(value) {
-    return String(value).replace(/[&<>"']/g, (character) => ({
+  return String(value).replace(
+    /[&<>"']/g,
+    (character) =>
+      ({
         "&": "&amp;",
         "<": "&lt;",
         ">": "&gt;",
-        "\"": "&quot;",
-        "'": "&#39;"
-    })[character]);
+        '"': "&quot;",
+        "'": "&#39;",
+      })[character],
+  );
 }
 
 function renderOptions(options, selectedId) {
-    return options.map((option) => {
-        const selected = option.id === selectedId ? " selected" : "";
-        return `<option value="${escapeHtml(option.id)}"${selected}>${escapeHtml(option.name)}</option>`;
-    }).join("");
+  return options
+    .map((option) => {
+      const selected = option.id === selectedId ? " selected" : "";
+      return `<option value="${escapeHtml(option.id)}"${selected}>${escapeHtml(option.name)}</option>`;
+    })
+    .join("");
 }
 
 export function renderCustomization(product, configuration = {}) {
-    const firstMaterial = product.materials[0].id;
-    const firstSize = product.sizes[0].id;
-    const firstFinish = product.finishes[0].id;
+  const firstMaterial = product.materials[0].id;
+  const firstSize = product.sizes[0].id;
+  const firstFinish = product.finishes[0].id;
 
-    return `
+  return `
     <div class="config-grid">
       <label>
         Size

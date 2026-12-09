@@ -15,7 +15,11 @@
       "sizes": [
         { "id": "small", "name": "2 x 2 in", "factor": 1 },
         { "id": "medium", "name": "3 x 3 in", "factor": 1.5 },
-        { "id": "custom", "name": "Custom size (quote required)", "factor": null }
+        {
+          "id": "custom",
+          "name": "Custom size (quote required)",
+          "factor": null
+        }
       ],
       "finishes": [
         { "id": "none", "name": "Uncoated", "feePerUnit": 0 },
@@ -44,7 +48,11 @@
       "sizes": [
         { "id": "small", "name": "Up to 2 in", "factor": 1 },
         { "id": "large", "name": "Up to 4 in", "factor": 1.7 },
-        { "id": "custom", "name": "Custom size (quote required)", "factor": null }
+        {
+          "id": "custom",
+          "name": "Custom size (quote required)",
+          "factor": null
+        }
       ],
       "finishes": [
         { "id": "none", "name": "Standard", "feePerUnit": 0 },
@@ -74,7 +82,11 @@
         { "id": "small", "name": "Small", "factor": 1 },
         { "id": "medium", "name": "Medium", "factor": 1.35 },
         { "id": "large", "name": "Large", "factor": 1.75 },
-        { "id": "custom", "name": "Custom size (quote required)", "factor": null }
+        {
+          "id": "custom",
+          "name": "Custom size (quote required)",
+          "factor": null
+        }
       ],
       "finishes": [
         { "id": "none", "name": "Standard", "feePerUnit": 0 },
@@ -103,12 +115,20 @@
       "sizes": [
         { "id": "letter", "name": "Letter (8.5 x 11 in)", "factor": 1 },
         { "id": "half", "name": "Half letter (5.5 x 8.5 in)", "factor": 0.65 },
-        { "id": "custom", "name": "Custom size (quote required)", "factor": null }
+        {
+          "id": "custom",
+          "name": "Custom size (quote required)",
+          "factor": null
+        }
       ],
       "finishes": [
         { "id": "none", "name": "Uncoated", "feePerUnit": 0 },
         { "id": "gloss", "name": "Gloss coating", "feePerUnit": 0.03 },
-        { "id": "double-sided", "name": "Double-sided printing", "feePerUnit": 0.06 }
+        {
+          "id": "double-sided",
+          "name": "Double-sided printing",
+          "feePerUnit": 0.06
+        }
       ],
       "minQuantity": 100,
       "leadTime": "2-4 business days",
@@ -132,7 +152,11 @@
       "sizes": [
         { "id": "standard", "name": "Standard (3.5 x 2 in)", "factor": 1 },
         { "id": "square", "name": "Square (2.5 x 2.5 in)", "factor": 1.15 },
-        { "id": "custom", "name": "Custom size (quote required)", "factor": null }
+        {
+          "id": "custom",
+          "name": "Custom size (quote required)",
+          "factor": null
+        }
       ],
       "finishes": [
         { "id": "none", "name": "Standard", "feePerUnit": 0 },
@@ -162,7 +186,11 @@
       "sizes": [
         { "id": "small", "name": "2 x 4 ft", "factor": 1 },
         { "id": "medium", "name": "3 x 6 ft", "factor": 1.6 },
-        { "id": "custom", "name": "Custom dimensions (quote required)", "factor": null }
+        {
+          "id": "custom",
+          "name": "Custom dimensions (quote required)",
+          "factor": null
+        }
       ],
       "finishes": [
         { "id": "none", "name": "Trimmed edges", "feePerUnit": 0 },
@@ -186,7 +214,11 @@
       "sizes": [
         { "id": "pocket", "name": "Pocket book", "factor": 1 },
         { "id": "standard", "name": "Standard book", "factor": 1.4 },
-        { "id": "custom", "name": "Custom format (quote required)", "factor": null }
+        {
+          "id": "custom",
+          "name": "Custom format (quote required)",
+          "factor": null
+        }
       ],
       "finishes": [
         { "id": "none", "name": "Standard binding", "feePerUnit": 0 },
@@ -214,7 +246,11 @@
       "sizes": [
         { "id": "small", "name": "Small box", "factor": 1 },
         { "id": "medium", "name": "Medium box", "factor": 1.5 },
-        { "id": "custom", "name": "Custom dimensions (quote required)", "factor": null }
+        {
+          "id": "custom",
+          "name": "Custom dimensions (quote required)",
+          "factor": null
+        }
       ],
       "finishes": [
         { "id": "none", "name": "Standard", "feePerUnit": 0 },
