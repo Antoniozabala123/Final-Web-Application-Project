@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Document | Antonio Zabala</title>
+    <meta
+      name="description"
+      content="WDD 330 - Web Frontend Development - Antonio Zabala"
+    />
+    <meta name="author" content="Antonio Zabala" />
+
+    <!---style meta twitter here-->
+    <meta
+      property="og:title"
+      content="WDD 330 Final project | Antonio Zabala Course Assignment"
+    />
+    <meta
+      property="og:description"
+      content="Explore the WDD 330 final project by Antonio Zabala. Discover campus project links, responsive design resources, and student assignments."
+    />
+    <meta
+      property="og:image"
+      content="https://antoniozabala123.github.io/wdd330/index.html"
+    />
+    <meta property="og:url" content="https://github.io" />
+
+    <!---style sheet here-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" href="/assets/logo-C1UI8Nza.svg" type="image/svg+xml" />
+    <script src="js/config.js"></script>
+    <script type="module" crossorigin src="/assets/product-BoHwfILA.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/cart-E80vdccW.js">
+    <link rel="stylesheet" crossorigin href="/assets/cart-D2SDgR15.css">
+    <link rel="stylesheet" crossorigin href="/assets/product-1UIMb698.css">
+  </head>
+
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="header-main">
+          <a class="brand" href="index.html" aria-label="PrintSolutions home">
+            <span class="brand-mark" aria-hidden="true"><span></span></span>
+            <span class="brand-name">PRINT<span>solutions</span></span>
+          </a>
+          <form class="search" role="search" action="products.html">
+            <label class="visually-hidden" for="site-search"
+              >Search products</label
+            >
+            <input
+              id="site-search"
+              type="search"
+              name="q"
+              placeholder="Search products"
+            />
+            <button type="submit" aria-label="Search">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="10.8" cy="10.8" r="6.3"></circle>
+                <path d="m15.5 15.5 4.2 4.2"></path>
+              </svg>
+            </button>
+          </form>
+          <a class="cart-link" href="#cart-section">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6"
+              ></path>
+              <circle cx="10" cy="19" r="1.2"></circle>
+              <circle cx="18" cy="19" r="1.2"></circle>
+            </svg>
+            Cart <span class="cart-count" data-cart-count>0</span>
+          </a>
+          <a class="sign-in" href="admin.html">Admin</a>
+        </div>
+        <nav class="category-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="#catalog">Catalog</a>
+          <a href="#cart-section">Cart and checkout</a>
+        </nav>
+      </header>
+
+      <main class="content-page">
+        <section class="page-heading" id="catalog">
+          <p class="eyebrow">PRINT SOLUTIONS CATALOG</p>
+          <h1>Find the right print for your project</h1>
+          <p>
+            Choose a product to see available sizes, materials, finishes, and
+            pricing.
+          </p>
+        </section>
+
+        <p class="demo-notice" id="catalog-notice" role="note"></p>
+
+        <section class="catalog-tools" aria-label="Catalog filters">
+          <label>
+            Search products
+            <input
+              id="catalog-search"
+              type="search"
+              placeholder="Try “labels” or “business cards”"
+            />
+          </label>
+          <label>
+            Category
+            <select id="catalog-category">
+              <option value="">All categories</option>
+            </select>
+          </label>
+        </section>
+        <p
+          class="catalog-status"
+          id="catalog-status"
+          role="status"
+          aria-live="polite"
+        >
+          Loading catalog...
+        </p>
+        <section
+          class="product-grid"
+          id="product-grid"
+          aria-label="Products"
+        ></section>
+
+        <section
+          class="cart-section"
+          id="cart-section"
+          aria-labelledby="cart-title"
+        >
+          <div class="cart-heading">
+            <div>
+              <p class="eyebrow">YOUR REQUEST</p>
+              <h2 id="cart-title">Cart and checkout</h2>
+            </div>
+            <p>
+              Review your print jobs. Orders are submitted for confirmation and
+              paid for later.
+            </p>
+          </div>
+
+          <div class="cart-layout">
+            <div>
+              <div id="cart-items" class="cart-items" aria-live="polite">
+                <p class="empty-state">
+                  Your cart is empty. Choose a product to get started.
+                </p>
+              </div>
+            </div>
+
+            <form id="checkout-form" class="checkout-form">
+              <h3>Contact and request details</h3>
+              <label>
+                Request type
+                <select id="request-type" name="request-type">
+                  <option value="order">Place order (pay later)</option>
+                  <option value="quote">Request a custom quote</option>
+                </select>
+              </label>
+              <label>
+                Name
+                <input
+                  name="name"
+                  autocomplete="name"
+                  required
+                  maxlength="100"
+                />
+              </label>
+              <label>
+                Email
+                <input
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  maxlength="200"
+                />
+              </label>
+              <label>
+                Phone <span class="optional-label">(optional)</span>
+                <input
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  maxlength="40"
+                />
+              </label>
+              <label>
+                Project notes / custom specifications
+                <textarea
+                  name="notes"
+                  rows="4"
+                  maxlength="1000"
+                  placeholder="Add delivery details, dimensions, or special requirements"
+                ></textarea>
+              </label>
+              <label>
+                Artwork or reference files
+                <span class="optional-label">(optional, max 10 MB each)</span>
+                <input
+                  name="artwork"
+                  type="file"
+                  accept=".jpg,.jpeg,.png,.webp,.pdf"
+                  multiple
+                />
+              </label>
+              <p class="field-help">
+                Files are uploaded only when Cloudinary is configured. Do not
+                select sensitive documents.
+              </p>
+              <p id="checkout-summary" class="checkout-summary">
+                Your order summary will appear here.
+              </p>
+              <button
+                class="button button-primary submit-request"
+                type="submit"
+              >
+                Submit request
+              </button>
+              <p
+                id="checkout-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+              ></p>
+              <p class="pay-later-note">
+                No online payment is collected. The shop will contact you to
+                confirm pricing and next steps.
+              </p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"><span></span></span>
+          <span class="brand-name">PRINT<span>solutions</span></span>
+        </a>
+        <p>Print and branding solutions for your business.</p>
+        <a href="#catalog">Browse catalog</a>
+      </footer>
+    </div>
+
+    <dialog
+      class="product-dialog"
+      id="product-dialog"
+      aria-label="Product details"
+    >
+      <div id="product-detail-content"></div>
+    </dialog>
+  </body>
+</html>
