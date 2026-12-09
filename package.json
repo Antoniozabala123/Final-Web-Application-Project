@@ -3,17 +3,18 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  
   "scripts": {
-    "start": "vite",
-    "dev": "vite",
-    "build": "vite build",
+    "start": "node ./node_modules/vite/bin/vite.js",
+    "dev": "node ./node_modules/vite/bin/vite.js",
+    "build": "node ./node_modules/vite/bin/vite.js build",
     "lint": "eslint src/js",
     "format": "prettier --write \"src/**/*.{html,css,js,json}\""
   },
+  "dependencies": {
+    "vite": "^8.4.2"
+  },
   "devDependencies": {
     "eslint": "^10.16.0",
-    "prettier": "^3.10.2",
-    "vite": "^8.4.2"
+    "prettier": "^3.5.3"
   }
 }
