@@ -7,7 +7,7 @@
       "name": "Custom Labels",
       "category": "Labels",
       "description": "Printed product labels for packaging, jars, bottles, and retail goods.",
-      "image": "public/image/products sticker/sticker business.jpg",
+      "image": "image/products%20sticker/sticker%20business.jpg",
       "materials": [
         { "id": "paper", "name": "Coated paper", "factor": 1 },
         { "id": "vinyl", "name": "Water-resistant vinyl", "factor": 1.35 }
@@ -40,7 +40,7 @@
       "name": "Custom Stickers",
       "category": "Stickers",
       "description": "Custom-cut stickers for product packaging, promotions, and events.",
-      "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=900&q=80",
+      "image": "image/products%20sticker/sticker%20business.jpg",
       "materials": [
         { "id": "paper", "name": "Sticker paper", "factor": 1 },
         { "id": "vinyl", "name": "Outdoor vinyl", "factor": 1.4 }
@@ -73,7 +73,7 @@
       "name": "Custom Bags",
       "category": "Bags",
       "description": "Branded carry bags for retail shops, events, and product packaging.",
-      "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "image": "image/products%20sticker/Bolsas%20personalizadas.jpg",
       "materials": [
         { "id": "kraft", "name": "Kraft paper", "factor": 1 },
         { "id": "recycled", "name": "Recycled paper", "factor": 1.2 }
@@ -107,7 +107,7 @@
       "name": "Flyers",
       "category": "Flyers",
       "description": "Promotional flyers for campaigns, menus, events, and announcements.",
-      "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=900&q=80",
+      "image": "image/products%20sticker/Volantes.jpg",
       "materials": [
         { "id": "standard", "name": "Standard paper", "factor": 1 },
         { "id": "premium", "name": "Premium paper", "factor": 1.3 }
@@ -144,7 +144,7 @@
       "name": "Business Cards",
       "category": "Business cards",
       "description": "Professional cards with a choice of paper stocks and finishes.",
-      "image": "image/products/business-cards.svg",
+      "image": "image/products%20sticker/tarjeta.jpg",
       "materials": [
         { "id": "standard", "name": "Standard card stock", "factor": 1 },
         { "id": "premium", "name": "Premium thick stock", "factor": 1.4 }
@@ -178,7 +178,7 @@
       "name": "Banners",
       "category": "Banners",
       "description": "Large-format banners for storefronts, events, and outdoor promotion.",
-      "image": "https://images.unsplash.com/photo-1504270997636-07ddfbd48945?auto=format&fit=crop&w=900&q=80",
+      "image": "image/products%20sticker/banner.jpg",
       "materials": [
         { "id": "vinyl", "name": "Outdoor vinyl", "factor": 1 },
         { "id": "fabric", "name": "Display fabric", "factor": 1.25 }
@@ -206,7 +206,7 @@
       "name": "Receipt Books",
       "category": "Receipt books",
       "description": "Sequentially numbered receipt books for service businesses and shops.",
-      "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=80",
+      "image": "image/portada/Fullerton%20Printing%20Services.jpg",
       "materials": [
         { "id": "duplicate", "name": "Duplicate paper", "factor": 1 },
         { "id": "triplicate", "name": "Triplicate paper", "factor": 1.35 }
@@ -238,7 +238,7 @@
       "name": "Custom Boxes",
       "category": "Boxes",
       "description": "Branded boxes and packaging designed around your product.",
-      "image": "https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=900&q=80",
+      "image": "image/products%20sticker/Postal%20Boxes.jpg",
       "materials": [
         { "id": "kraft", "name": "Kraft board", "factor": 1 },
         { "id": "cardboard", "name": "Printed cardboard", "factor": 1.25 }

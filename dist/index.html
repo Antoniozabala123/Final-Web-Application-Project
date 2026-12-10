@@ -1,298 +1,333 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project Document | Antonio Zabala</title>
-    <meta
-      name="description"
-      content="WDD 231 - Web Frontend Development - Antonio Zabala"
-    />
-    <meta name="author" content="Antonio Zabala" />
+    <meta name="description" content="WDD 231 - Web Frontend Development - Antonio Zabala">
+    <meta name="author" content="Antonio Zabala">
 
     <!---style meta twitter here-->
-    <meta
-      property="og:title"
-      content="WDD 330 Final project | Antonio Zabala Course Assignment"
-    />
-    <meta
-      property="og:description"
-      content="Explore the WDD 330 final project by Antonio Zabala. Discover campus project links, responsive design resources, and student assignments."
-    />
-    <meta
-      property="og:image"
-      content="https://antoniozabala123.github.io/wdd330/index.html"
-    />
-    <meta property="og:url" content="https://github.io" />
+    <meta property="og:title" content="WDD 330 Final project | Antonio Zabala Course Assignment">
+    <meta property="og:description"
+        content="Explore the WDD 330 final project by Antonio Zabala. Discover campus project links, responsive design resources, and student assignments.">
+    <meta property="og:image" content="https://antoniozabala123.github.io/wdd330/index.html">
+    <meta property="og:url" content="https://github.io">
 
     <!---style sheet here-->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 
-    <link rel="icon" href="image/logo/logo.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/assets/main-DmlDx3Ua.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/cart-E80vdccW.js">
-    <link rel="stylesheet" crossorigin href="/assets/cart-D2SDgR15.css">
-  </head>
+    <link rel="icon" href="image/logo/logo.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+  <script type="module" crossorigin src="/assets/main-BGzAWljP.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/cart-E80vdccW.js">
+  <link rel="stylesheet" crossorigin href="/assets/cart-D2SDgR15.css">
+</head>
 
-  <body>
+<body>
+
     <div class="site-shell">
-      <!-- HEADER -->
-      <header class="site-header">
-        <div class="header-main">
-          <!-- LOGO -->
-          <a class="brand" href="index.html" aria-label="PrintSolutions, home">
-            <span class="brand-mark" aria-hidden="true">
-              <span></span>
-            </span>
 
-            <span class="brand-name"> PRINT<span>solutions</span> </span>
-          </a>
+        <!-- HEADER -->
+        <header class="site-header">
 
-          <!-- SEARCH -->
-          <form class="search" role="search" action="product.html">
-            <label class="visually-hidden" for="site-search">
-              Search products
-            </label>
+            <div class="header-main">
 
-            <input
-              id="site-search"
-              type="search"
-              name="q"
-              placeholder="Search products"
-            />
+                <!-- LOGO -->
+                <a class="brand" href="index.html" aria-label="PrintSolutions, home">
+                    <span class="brand-mark" aria-hidden="true">
+                        <span></span>
+                    </span>
 
-            <button type="submit" aria-label="Search">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="10.8" cy="10.8" r="6.3"></circle>
-                <path d="m15.5 15.5 4.2 4.2"></path>
-              </svg>
-            </button>
-          </form>
+                    <span class="brand-name">
+                        PRINT<span>solutions</span>
+                    </span>
+                </a>
 
-          <!-- CUSTOMER SUPPORT -->
-          <a class="header-detail phone" href="product.html#cart-section">
-            <span class="detail-icon" aria-hidden="true">✦</span>
-            <span>Personalized support</span>
-          </a>
+                <!-- SEARCH -->
+                <form class="search" role="search" action="product.html">
 
-          <!-- SERVICE -->
-          <div class="header-detail location">
-            <span class="detail-icon" aria-hidden="true">⌖</span>
+                    <label class="visually-hidden" for="site-search">
+                        Search products
+                    </label>
 
-            <span>
-              <strong>Custom print</strong>
-              <small>For every project</small>
-            </span>
-          </div>
+                    <input id="site-search" type="search" name="q" placeholder="Search products">
 
-          <!-- SHOPPING CART -->
-          <a class="cart-link" href="product.html#cart-section">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6"
-              ></path>
-              <circle cx="10" cy="19" r="1.2"></circle>
-              <circle cx="18" cy="19" r="1.2"></circle>
-            </svg>
+                    <button type="submit" aria-label="Search">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="10.8" cy="10.8" r="6.3"></circle>
+                            <path d="m15.5 15.5 4.2 4.2"></path>
+                        </svg>
+                    </button>
 
-            Cart <span class="cart-count" data-cart-count>0</span>
-          </a>
+                </form>
 
-          <!-- SIGN IN -->
-          <a class="sign-in" href="admin.html"> Sign in </a>
-        </div>
+                <!-- CUSTOMER SUPPORT -->
+                <a class="header-detail phone" href="product.html#cart-section">
+                    <span class="detail-icon" aria-hidden="true">✦</span>
+                    <span>Personalized support</span>
+                </a>
 
-        <!-- CATEGORY NAVIGATION -->
-        <nav class="category-nav" aria-label="Product categories">
-          <a href="product.html?category=Labels#catalog"> Labels </a>
+                <!-- SERVICE -->
+                <div class="header-detail location">
+                    <span class="detail-icon" aria-hidden="true">⌖</span>
 
-          <a href="product.html?category=Stickers#catalog"> Stickers </a>
+                    <span>
+                        <strong>Custom print</strong>
+                        <small>For every project</small>
+                    </span>
+                </div>
 
-          <a href="product.html?category=Bags#catalog"> Custom Bags </a>
+                <!-- SHOPPING CART -->
+                <a class="cart-link" href="product.html#cart-section">
 
-          <a href="product.html?category=Flyers#catalog"> Flyers </a>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6"></path>
+                        <circle cx="10" cy="19" r="1.2"></circle>
+                        <circle cx="18" cy="19" r="1.2"></circle>
+                    </svg>
 
-          <a href="product.html?category=Banners#catalog"> Banners </a>
-        </nav>
-      </header>
+                    Cart <span class="cart-count" data-cart-count>0</span>
+                </a>
 
-      <main>
-        <!-- HERO SECTION -->
-        <section class="hero" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <p class="eyebrow">EVERYTHING FOR YOUR BRAND</p>
+                <!-- SIGN IN -->
+                <a class="sign-in" href="admin.html">
+                    Sign in
+                </a>
 
-            <h1 id="hero-title">
-              Everything your brand needs — fast, easy, all in one place
-            </h1>
-
-            <p class="hero-description">
-              We help you select and design products that make your brand stand
-              out, while keeping the ordering process simple and transparent.
-            </p>
-
-            <div class="hero-actions">
-              <a class="button button-primary" href="product.html">
-                View Catalog
-              </a>
-
-              <a
-                class="button button-secondary"
-                href="product.html#cart-section"
-              >
-                Get a Consultation
-              </a>
             </div>
-          </div>
 
-          <!-- HERO IMAGE -->
-          <div class="hero-visual">
-            <img
-              src="image/portada/portada.jpg"
-              alt="Industrial machinery in a production facility"
-            />
-          </div>
-        </section>
+            <!-- CATEGORY NAVIGATION -->
+            <nav class="category-nav" aria-label="Product categories">
 
-        <!-- BENEFITS SECTION -->
-        <section class="benefits" id="about" aria-labelledby="benefits-title">
-          <div class="benefits-heading">
-            <p class="eyebrow">PRINTING &amp; BRANDING</p>
+                <a href="product.html?category=Labels#catalog">
+                    Labels
+                </a>
 
-            <h2 id="benefits-title">
-              From business cards to outdoor advertising — complete printing
-              solutions for your brand.
-            </h2>
-          </div>
+                <a href="product.html?category=Stickers#catalog">
+                    Stickers
+                </a>
 
-          <div class="benefit-grid">
-            <!-- BENEFIT 1 -->
-            <article class="benefit-card">
-              <span class="benefit-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M7 4h10v3H7zM5 7h14v12H5z"></path>
-                  <path d="M9 11h6M9 14h4"></path>
-                  <circle cx="17" cy="16" r="2"></circle>
-                </svg>
-              </span>
+                <a href="product.html?category=Bags#catalog">
+                    Custom Bags
+                </a>
 
-              <h3>Over 10 Years of Experience</h3>
+                <a href="product.html?category=Flyers#catalog">
+                    Flyers
+                </a>
 
-              <p>
-                Completed projects and satisfied customers who trust our work.
-              </p>
-            </article>
+                <a href="product.html?category=Banners#catalog">
+                    Banners
+                </a>
 
-            <!-- BENEFIT 2 -->
-            <article class="benefit-card">
-              <span class="benefit-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M3 12h5l2 2h3l2-2h6v6H3z"></path>
-                  <path d="m8 12 3-4 3 4M11 8V5"></path>
-                  <circle cx="7" cy="18" r="1"></circle>
-                  <circle cx="17" cy="18" r="1"></circle>
-                </svg>
-              </span>
+            </nav>
 
-              <h3>In-House Production</h3>
+        </header>
 
-              <p>
-                We manage every stage, from design to printing and finishing.
-              </p>
-            </article>
+        <main>
 
-            <!-- BENEFIT 3 -->
-            <article class="benefit-card">
-              <span class="benefit-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <circle cx="12" cy="13" r="7"></circle>
-                  <path d="M12 9v4l3 2M5 4 3 6M19 4l2 2M2 13h2"></path>
-                </svg>
-              </span>
+            <!-- HERO SECTION -->
+            <section class="hero" aria-labelledby="hero-title">
 
-              <h3>Fast Turnaround</h3>
+                <div class="hero-copy">
 
-              <p>
-                We value your time and work to deliver quickly without
-                compromising quality.
-              </p>
-            </article>
+                    <p class="eyebrow">
+                        EVERYTHING FOR YOUR BRAND
+                    </p>
 
-            <!-- BENEFIT 4 -->
-            <article class="benefit-card">
-              <span class="benefit-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"></path>
-                  <circle cx="7" cy="18" r="1.5"></circle>
-                  <circle cx="18" cy="18" r="1.5"></circle>
-                </svg>
-              </span>
+                    <h1 id="hero-title">
+                        Everything your brand needs — fast, easy, all in one place
+                    </h1>
 
-              <h3>Delivery Where You Need It</h3>
+                    <p class="hero-description">
+                        We help you select and design products that make
+                        your brand stand out, while keeping the ordering
+                        process simple and transparent.
+                    </p>
 
-              <p>
-                We coordinate shipping to help ensure your products arrive
-                safely and on time.
-              </p>
-            </article>
-          </div>
-        </section>
-      </main>
+                    <div class="hero-actions">
 
-      <!-- FOOTER -->
-      <footer class="site-footer" id="contact">
-        <a class="brand" href="index.html">
-          <span class="brand-mark" aria-hidden="true">
-            <span></span>
-          </span>
+                        <a class="button button-primary" href="product.html">
+                            View Catalog
+                        </a>
 
-          <span class="brand-name"> PRINT<span>solutions</span> </span>
-        </a>
-        <div class="social">
-          <a href="https://www.linkedin.com/" target="_blank">
-            <img
-              src="image/logo/linkedin.svg"
-              alt="LinkedIn"
-              width="16"
-              height="16"
-            />
-          </a>
-          <a href="https://x.com/home" target="_blank">
-            <img
-              src="image/logo/twitter-x.svg"
-              alt="Twitter"
-              width="16"
-              height="16"
-            />
-          </a>
-          <a href="https://www.facebook.com/" target="_blank">
-            <img
-              src="image/logo/facebook_3488299.png"
-              alt="Facebook"
-              width="16"
-              height="16"
-            />
-          </a>
-          <a href="https://www.instagram.com/" target="_blank">
-            <img
-              src="image/logo/camera_14715310.png"
-              alt="Instagram"
-              width="16"
-              height="16"
-            />
-          </a>
-        </div>
+                        <a class="button button-secondary" href="product.html#cart-section">
+                            Get a Consultation
+                        </a>
 
-        <p>&copy; <span id="currentYear"></span> Antonio Zabala - Caracas</p>
-        <p>Last Modification: <span id="lastModified"></span></p>
+                    </div>
 
-        <a href="products.html#cart-section"> Request a Quote </a>
-      </footer>
+                </div>
+
+
+                <!-- HERO IMAGE -->
+                <div class="hero-visual">
+
+                    <img src="image/portada/portada.jpg" alt="Industrial machinery in a production facility">
+
+                </div>
+
+            </section>
+
+
+            <!-- BENEFITS SECTION -->
+            <section class="benefits" id="about" aria-labelledby="benefits-title">
+
+                <div class="benefits-heading">
+
+                    <p class="eyebrow">
+                        PRINTING &amp; BRANDING
+                    </p>
+
+                    <h2 id="benefits-title">
+                        From business cards to outdoor advertising —
+                        complete printing solutions for your brand.
+                    </h2>
+
+                </div>
+
+
+                <div class="benefit-grid">
+
+                    <!-- BENEFIT 1 -->
+                    <article class="benefit-card">
+
+                        <span class="benefit-icon" aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M7 4h10v3H7zM5 7h14v12H5z"></path>
+                                <path d="M9 11h6M9 14h4"></path>
+                                <circle cx="17" cy="16" r="2"></circle>
+                            </svg>
+
+                        </span>
+
+                        <h3>Over 10 Years of Experience</h3>
+
+                        <p>
+                            Completed projects and satisfied customers
+                            who trust our work.
+                        </p>
+
+                    </article>
+
+
+                    <!-- BENEFIT 2 -->
+                    <article class="benefit-card">
+
+                        <span class="benefit-icon" aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 12h5l2 2h3l2-2h6v6H3z"></path>
+                                <path d="m8 12 3-4 3 4M11 8V5"></path>
+                                <circle cx="7" cy="18" r="1"></circle>
+                                <circle cx="17" cy="18" r="1"></circle>
+                            </svg>
+
+                        </span>
+
+                        <h3>In-House Production</h3>
+
+                        <p>
+                            We manage every stage, from design
+                            to printing and finishing.
+                        </p>
+
+                    </article>
+
+
+                    <!-- BENEFIT 3 -->
+                    <article class="benefit-card">
+
+                        <span class="benefit-icon" aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="13" r="7"></circle>
+                                <path d="M12 9v4l3 2M5 4 3 6M19 4l2 2M2 13h2"></path>
+                            </svg>
+
+                        </span>
+
+                        <h3>Fast Turnaround</h3>
+
+                        <p>
+                            We value your time and work to deliver
+                            quickly without compromising quality.
+                        </p>
+
+                    </article>
+
+
+                    <!-- BENEFIT 4 -->
+                    <article class="benefit-card">
+
+                        <span class="benefit-icon" aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"></path>
+                                <circle cx="7" cy="18" r="1.5"></circle>
+                                <circle cx="18" cy="18" r="1.5"></circle>
+                            </svg>
+
+                        </span>
+
+                        <h3>Delivery Where You Need It</h3>
+
+                        <p>
+                            We coordinate shipping to help ensure
+                            your products arrive safely and on time.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- FOOTER -->
+        <footer class="site-footer" id="contact">
+
+            <a class="brand" href="index.html">
+
+                <span class="brand-mark" aria-hidden="true">
+                    <span></span>
+                </span>
+
+                <span class="brand-name">
+                    PRINT<span>solutions</span>
+                </span>
+
+            </a>
+            <div class="social">
+                <a href="https://www.linkedin.com/" target="_blank">
+                    <img src="image/logo/linkedin.svg" alt="LinkedIn" width="16" height="16">
+                </a>
+                <a href="https://x.com/home" target="_blank">
+                    <img src="image/logo/twitter-x.svg" alt="Twitter" width="16" height="16">
+                </a>
+                <a href="https://www.facebook.com/" target="_blank">
+                    <img src="image/logo/facebook_3488299.png" alt="Facebook" width="16" height="16">
+                </a>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="image/logo/camera_14715310.png" alt="Instagram" width="16" height="16">
+                </a>
+            </div>
+
+            <p>&copy; <span id="currentYear"></span> Antonio Zabala - Caracas</p>
+            <p>Last Modification: <span id="lastModified"></span></p>
+
+            <a href="product.html#cart-section"> Request a Quote </a>
+
+        </footer>
+
     </div>
-  </body>
+
+</body>
+
 </html>
