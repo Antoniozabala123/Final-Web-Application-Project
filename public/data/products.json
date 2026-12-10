@@ -7,7 +7,7 @@
       "name": "Custom Labels",
       "category": "Labels",
       "description": "Printed product labels for packaging, jars, bottles, and retail goods.",
-      "image": "image/products sticker/sticker business.jpg",
+      "image": "public/image/products sticker/sticker business.jpg",
       "materials": [
         { "id": "paper", "name": "Coated paper", "factor": 1 },
         { "id": "vinyl", "name": "Water-resistant vinyl", "factor": 1.35 }
