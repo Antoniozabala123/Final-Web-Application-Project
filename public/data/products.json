@@ -1,0 +1,265 @@
+{
+  "currency": "USD",
+  "notice": "Sample catalog and demo prices. Replace them with your shop's approved products, rates, and lead times before launch.",
+  "products": [
+    {
+      "id": "labels",
+      "name": "Custom Labels",
+      "category": "Labels",
+      "description": "Printed product labels for packaging, jars, bottles, and retail goods.",
+      "image": "image/products sticker/sticker business.jpg",
+      "materials": [
+        { "id": "paper", "name": "Coated paper", "factor": 1 },
+        { "id": "vinyl", "name": "Water-resistant vinyl", "factor": 1.35 }
+      ],
+      "sizes": [
+        { "id": "small", "name": "2 x 2 in", "factor": 1 },
+        { "id": "medium", "name": "3 x 3 in", "factor": 1.5 },
+        {
+          "id": "custom",
+          "name": "Custom size (quote required)",
+          "factor": null
+        }
+      ],
+      "finishes": [
+        { "id": "none", "name": "Uncoated", "feePerUnit": 0 },
+        { "id": "gloss", "name": "Gloss laminate", "feePerUnit": 0.04 },
+        { "id": "matte", "name": "Matte laminate", "feePerUnit": 0.05 }
+      ],
+      "minQuantity": 50,
+      "leadTime": "3-5 business days",
+      "notes": "Supply artwork with bleed around the cut line.",
+      "priceTiers": [
+        { "min": 50, "unitPrice": 0.28 },
+        { "min": 250, "unitPrice": 0.2 },
+        { "min": 1000, "unitPrice": 0.14 }
+      ]
+    },
+    {
+      "id": "stickers",
+      "name": "Custom Stickers",
+      "category": "Stickers",
+      "description": "Custom-cut stickers for product packaging, promotions, and events.",
+      "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=900&q=80",
+      "materials": [
+        { "id": "paper", "name": "Sticker paper", "factor": 1 },
+        { "id": "vinyl", "name": "Outdoor vinyl", "factor": 1.4 }
+      ],
+      "sizes": [
+        { "id": "small", "name": "Up to 2 in", "factor": 1 },
+        { "id": "large", "name": "Up to 4 in", "factor": 1.7 },
+        {
+          "id": "custom",
+          "name": "Custom size (quote required)",
+          "factor": null
+        }
+      ],
+      "finishes": [
+        { "id": "none", "name": "Standard", "feePerUnit": 0 },
+        { "id": "gloss", "name": "Gloss laminate", "feePerUnit": 0.05 },
+        { "id": "die-cut", "name": "Custom die cut", "feePerUnit": 0.08 }
+      ],
+      "minQuantity": 50,
+      "leadTime": "3-5 business days",
+      "notes": "Complex cut paths may need a manual review.",
+      "priceTiers": [
+        { "min": 50, "unitPrice": 0.32 },
+        { "min": 250, "unitPrice": 0.24 },
+        { "min": 1000, "unitPrice": 0.16 }
+      ]
+    },
+    {
+      "id": "bags",
+      "name": "Custom Bags",
+      "category": "Bags",
+      "description": "Branded carry bags for retail shops, events, and product packaging.",
+      "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "materials": [
+        { "id": "kraft", "name": "Kraft paper", "factor": 1 },
+        { "id": "recycled", "name": "Recycled paper", "factor": 1.2 }
+      ],
+      "sizes": [
+        { "id": "small", "name": "Small", "factor": 1 },
+        { "id": "medium", "name": "Medium", "factor": 1.35 },
+        { "id": "large", "name": "Large", "factor": 1.75 },
+        {
+          "id": "custom",
+          "name": "Custom size (quote required)",
+          "factor": null
+        }
+      ],
+      "finishes": [
+        { "id": "none", "name": "Standard", "feePerUnit": 0 },
+        { "id": "gloss", "name": "Gloss finish", "feePerUnit": 0.12 },
+        { "id": "matte", "name": "Matte finish", "feePerUnit": 0.14 }
+      ],
+      "minQuantity": 50,
+      "leadTime": "5-7 business days",
+      "notes": "Handle style and print coverage can affect the final quote.",
+      "priceTiers": [
+        { "min": 50, "unitPrice": 1.1 },
+        { "min": 250, "unitPrice": 0.82 },
+        { "min": 1000, "unitPrice": 0.65 }
+      ]
+    },
+    {
+      "id": "flyers",
+      "name": "Flyers",
+      "category": "Flyers",
+      "description": "Promotional flyers for campaigns, menus, events, and announcements.",
+      "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=900&q=80",
+      "materials": [
+        { "id": "standard", "name": "Standard paper", "factor": 1 },
+        { "id": "premium", "name": "Premium paper", "factor": 1.3 }
+      ],
+      "sizes": [
+        { "id": "letter", "name": "Letter (8.5 x 11 in)", "factor": 1 },
+        { "id": "half", "name": "Half letter (5.5 x 8.5 in)", "factor": 0.65 },
+        {
+          "id": "custom",
+          "name": "Custom size (quote required)",
+          "factor": null
+        }
+      ],
+      "finishes": [
+        { "id": "none", "name": "Uncoated", "feePerUnit": 0 },
+        { "id": "gloss", "name": "Gloss coating", "feePerUnit": 0.03 },
+        {
+          "id": "double-sided",
+          "name": "Double-sided printing",
+          "feePerUnit": 0.06
+        }
+      ],
+      "minQuantity": 100,
+      "leadTime": "2-4 business days",
+      "notes": "Prices assume standard full-color printing.",
+      "priceTiers": [
+        { "min": 100, "unitPrice": 0.24 },
+        { "min": 500, "unitPrice": 0.16 },
+        { "min": 1000, "unitPrice": 0.11 }
+      ]
+    },
+    {
+      "id": "business-cards",
+      "name": "Business Cards",
+      "category": "Business cards",
+      "description": "Professional cards with a choice of paper stocks and finishes.",
+      "image": "image/products/business-cards.svg",
+      "materials": [
+        { "id": "standard", "name": "Standard card stock", "factor": 1 },
+        { "id": "premium", "name": "Premium thick stock", "factor": 1.4 }
+      ],
+      "sizes": [
+        { "id": "standard", "name": "Standard (3.5 x 2 in)", "factor": 1 },
+        { "id": "square", "name": "Square (2.5 x 2.5 in)", "factor": 1.15 },
+        {
+          "id": "custom",
+          "name": "Custom size (quote required)",
+          "factor": null
+        }
+      ],
+      "finishes": [
+        { "id": "none", "name": "Standard", "feePerUnit": 0 },
+        { "id": "matte", "name": "Matte finish", "feePerUnit": 0.02 },
+        { "id": "gloss", "name": "Gloss finish", "feePerUnit": 0.02 },
+        { "id": "laminated", "name": "Laminated", "feePerUnit": 0.04 }
+      ],
+      "minQuantity": 100,
+      "leadTime": "2-4 business days",
+      "notes": "Upload print-ready artwork with a safe area around text.",
+      "priceTiers": [
+        { "min": 100, "unitPrice": 0.18 },
+        { "min": 250, "unitPrice": 0.13 },
+        { "min": 500, "unitPrice": 0.09 }
+      ]
+    },
+    {
+      "id": "banners",
+      "name": "Banners",
+      "category": "Banners",
+      "description": "Large-format banners for storefronts, events, and outdoor promotion.",
+      "image": "https://images.unsplash.com/photo-1504270997636-07ddfbd48945?auto=format&fit=crop&w=900&q=80",
+      "materials": [
+        { "id": "vinyl", "name": "Outdoor vinyl", "factor": 1 },
+        { "id": "fabric", "name": "Display fabric", "factor": 1.25 }
+      ],
+      "sizes": [
+        { "id": "small", "name": "2 x 4 ft", "factor": 1 },
+        { "id": "medium", "name": "3 x 6 ft", "factor": 1.6 },
+        {
+          "id": "custom",
+          "name": "Custom dimensions (quote required)",
+          "factor": null
+        }
+      ],
+      "finishes": [
+        { "id": "none", "name": "Trimmed edges", "feePerUnit": 0 },
+        { "id": "grommets", "name": "Grommets", "feePerUnit": 5 },
+        { "id": "hems", "name": "Hems and grommets", "feePerUnit": 8 }
+      ],
+      "minQuantity": 1,
+      "leadTime": "4-6 business days",
+      "notes": "Large-format and installation requirements may need a custom quote."
+    },
+    {
+      "id": "receipt-books",
+      "name": "Receipt Books",
+      "category": "Receipt books",
+      "description": "Sequentially numbered receipt books for service businesses and shops.",
+      "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=80",
+      "materials": [
+        { "id": "duplicate", "name": "Duplicate paper", "factor": 1 },
+        { "id": "triplicate", "name": "Triplicate paper", "factor": 1.35 }
+      ],
+      "sizes": [
+        { "id": "pocket", "name": "Pocket book", "factor": 1 },
+        { "id": "standard", "name": "Standard book", "factor": 1.4 },
+        {
+          "id": "custom",
+          "name": "Custom format (quote required)",
+          "factor": null
+        }
+      ],
+      "finishes": [
+        { "id": "none", "name": "Standard binding", "feePerUnit": 0 },
+        { "id": "numbered", "name": "Custom numbering", "feePerUnit": 0.2 }
+      ],
+      "minQuantity": 10,
+      "leadTime": "5-7 business days",
+      "notes": "Include the required fields and starting number in your artwork.",
+      "priceTiers": [
+        { "min": 10, "unitPrice": 3.5 },
+        { "min": 50, "unitPrice": 2.8 },
+        { "min": 100, "unitPrice": 2.3 }
+      ]
+    },
+    {
+      "id": "boxes",
+      "name": "Custom Boxes",
+      "category": "Boxes",
+      "description": "Branded boxes and packaging designed around your product.",
+      "image": "https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=900&q=80",
+      "materials": [
+        { "id": "kraft", "name": "Kraft board", "factor": 1 },
+        { "id": "cardboard", "name": "Printed cardboard", "factor": 1.25 }
+      ],
+      "sizes": [
+        { "id": "small", "name": "Small box", "factor": 1 },
+        { "id": "medium", "name": "Medium box", "factor": 1.5 },
+        {
+          "id": "custom",
+          "name": "Custom dimensions (quote required)",
+          "factor": null
+        }
+      ],
+      "finishes": [
+        { "id": "none", "name": "Standard", "feePerUnit": 0 },
+        { "id": "gloss", "name": "Gloss coating", "feePerUnit": 0.15 },
+        { "id": "matte", "name": "Matte coating", "feePerUnit": 0.18 }
+      ],
+      "minQuantity": 50,
+      "leadTime": "7-10 business days",
+      "notes": "Custom dielines and structural requirements require a manual quote."
+    }
+  ]
+}
