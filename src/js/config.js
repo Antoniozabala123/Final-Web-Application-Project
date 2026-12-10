@@ -8,7 +8,4 @@ window.PRINT_SOLUTIONS_CONFIG = {
     templateId: "template_g3rdltn",
     publicKey: "YhGDu_fmTjp09Ik-O",
   },
-  appsScriptUrl: "",
-  googleSheetUrl:
-    "https://docs.google.com/spreadsheets/d/1tnsFQ0ov87SpTPQotBm769IWghpO9hc4u_okCiRTLN4/edit?pli=1&gid=0#gid=0",
 };
